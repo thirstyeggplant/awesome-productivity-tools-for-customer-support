@@ -38,6 +38,7 @@ Open-source help desks are listed beside the commercial ones; a small team can s
 - [Crisp](https://crisp.chat) - Chat with a shared inbox and a free plan.
 - [tawk.to](https://www.tawk.to) - Free live chat.
 - [LiveChat](https://www.livechat.com) - Chat with routing and reports.
+- [QuatroChat](https://quatrochat.com) - Live chat with a shared team inbox and an AI chatbot; free live chat, paid plans for AI replies.
 
 ## Knowledge bases
 
